@@ -1,0 +1,19 @@
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px; position: relative; overflow: hidden;
+}
+.card::before {
+  content: ''; position: absolute; top: -30px; right: -30px;
+  width: 80px; height: 80px; border-radius: 50%; opacity: 0.06;
+}
+.blue::before  { background: var(--accent); }
+.teal::before  { background: var(--teal); }
+.coral::before { background: var(--coral); }
+.amber::before { background: var(--amber); }
+
+.label { font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; margin-bottom: 8px; }
+.value { font-size: 28px; font-weight: 600; color: var(--text); line-height: 1; }
+.delta { font-size: 11.5px; margin-top: 6px; }
+.up   { color: var(--teal); }
+.down { color: var(--coral); }
+.icon { position: absolute; top: 16px; right: 16px; font-size: 18px; opacity: 0.6; }

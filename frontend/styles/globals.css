@@ -1,0 +1,45 @@
+:root {
+  --navy:    #0B1526;
+  --navy2:   #0F1E35;
+  --navy3:   #152843;
+  --accent:  #4F8EF7;
+  --teal:    #00C9A7;
+  --coral:   #FF6B6B;
+  --amber:   #FFB84C;
+  --purple:  #9B6BFF;
+  --text:    #E8F0FE;
+  --text2:   #97AECB;
+  --text3:   #5C789F;
+  --card:    #0F1E35;
+  --card2:   #152843;
+  --border:  rgba(79, 142, 247, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--navy);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }

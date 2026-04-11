@@ -1,0 +1,41 @@
+.layout { display: grid; grid-template-columns: 1fr 360px; gap: 20px; }
+
+/* Timer Card */
+.timerCard { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; align-items: center; }
+
+.presets { display: flex; gap: 8px; margin-bottom: 16px; }
+.presetBtn { padding: 7px 16px; background: var(--card2); border: 1px solid var(--border); border-radius: 20px; font-size: 12px; color: var(--text3); cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.presetBtn:hover:not(:disabled) { border-color: var(--primary); color: var(--text2); }
+.presetActive { background: rgba(167,49,33,0.1); border-color: var(--primary); color: var(--primary); }
+.presetBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.subjectSelect { padding: 8px 14px; background: var(--card2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 13px; font-family: inherit; margin-bottom: 24px; width: 200px; text-align: center; }
+
+.timerRing { position: relative; width: 260px; height: 260px; margin-bottom: 24px; }
+.timerText { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
+.time { font-size: 48px; font-weight: 700; color: var(--text); font-family: 'Playfair Display', serif; letter-spacing: 2px; }
+.mode { font-size: 13px; color: var(--text3); margin-top: 4px; }
+
+.controls { display: flex; gap: 12px; }
+.startBtn { padding: 12px 36px; background: var(--primary); color: #fff; border: none; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.startBtn:hover { background: #3d7de8; transform: translateY(-1px); }
+.pauseBtn { padding: 12px 36px; background: var(--amber); color: #fff; border: none; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; }
+.resetBtn { padding: 12px 24px; background: var(--card2); border: 1px solid var(--border); border-radius: 10px; font-size: 14px; color: var(--text2); cursor: pointer; font-family: inherit; }
+.resetBtn:hover { border-color: var(--coral); color: var(--coral); }
+
+/* Stats Panel */
+.statsPanel { display: flex; flex-direction: column; gap: 14px; }
+
+.statsGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.statBox { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; text-align: center; }
+.statValue { font-size: 22px; font-weight: 700; color: var(--text); font-family: 'Playfair Display', serif; }
+.statLabel { font-size: 10px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 3px; }
+
+.chartCard { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+
+.breakdownCard { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.breakdownRow { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.breakdownLabel { font-size: 12px; color: var(--text2); min-width: 80px; }
+.breakdownBar { flex: 1; height: 6px; background: var(--card2); border-radius: 3px; overflow: hidden; }
+.breakdownFill { height: 100%; background: linear-gradient(90deg, var(--primary), var(--teal)); border-radius: 3px; }
+.breakdownValue { font-size: 11px; color: var(--text3); min-width: 40px; text-align: right; }

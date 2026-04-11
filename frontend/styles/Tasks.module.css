@@ -5,8 +5,8 @@
 .colTitle  { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text3); }
 .colCount  { font-size: 10px; background: var(--card2); padding: 2px 8px; border-radius: 10px; color: var(--text2); }
 
-.taskItem  { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 13px 14px; margin-bottom: 8px; transition: border-color 0.15s; }
-.taskItem:hover { border-color: var(--border2); }
+.taskItem  { background: var(--card); border: 1px solid var(--border2); border-radius: 10px; padding: 13px 14px; margin-bottom: 8px; transition: border-color 0.15s; box-shadow: var(--shadow); }
+.taskItem:hover { border-color: var(--primary); }
 .done { opacity: 0.55; }
 
 .taskCheck { display: flex; align-items: flex-start; gap: 10px; }
@@ -21,21 +21,21 @@
 .taskMeta  { display: flex; align-items: center; gap: 8px; margin-top: 6px; flex-wrap: wrap; }
 
 .pill     { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 500; }
-.pillHigh { background: rgba(255,107,107,0.12); color: var(--coral); }
-.pillMed  { background: rgba(255,184,76,0.12);  color: var(--amber); }
-.pillLow  { background: rgba(0,201,167,0.12);   color: var(--teal); }
+.pillHigh { background: rgba(220,38,38,0.1); color: var(--coral); }
+.pillMed  { background: rgba(217,119,6,0.1);  color: var(--amber); }
+.pillLow  { background: rgba(13,148,136,0.1);   color: var(--teal); }
 .due      { font-size: 10.5px; color: var(--text3); }
 
-.addForm { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+.addForm { background: var(--card); border: 1px solid var(--border2); border-radius: 12px; padding: 18px; box-shadow: var(--shadow); }
 .formTitle { font-size: 13px; font-weight: 500; color: var(--text); margin-bottom: 14px; }
 
 .fGroup { margin-bottom: 12px; }
 .fLabel { display: block; font-size: 11px; color: var(--text3); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 5px; }
-.fInput { width: 100%; background: var(--card2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 13px; color: var(--text); outline: none; font-family: inherit; transition: border-color 0.15s; }
-.fInput:focus { border-color: var(--accent); }
+.fInput { width: 100%; background: var(--card2); border: 1px solid var(--border2); border-radius: 8px; padding: 9px 12px; font-size: 13px; color: var(--text); outline: none; font-family: inherit; transition: border-color 0.15s; }
+.fInput:focus { border-color: var(--primary); }
 
-.addBtn { width: 100%; padding: 10px; border-radius: 8px; border: none; cursor: pointer; font-size: 13px; font-weight: 500; background: var(--accent); color: #fff; font-family: inherit; transition: all 0.18s; }
-.addBtn:hover:not(:disabled) { background: #3d7de8; }
+.addBtn { width: 100%; padding: 10px; border-radius: 8px; border: none; cursor: pointer; font-size: 13px; font-weight: 500; background: var(--primary); color: #fff; font-family: inherit; transition: all 0.18s; }
+.addBtn:hover:not(:disabled) { background: var(--primary2); }
 .addBtn:disabled { opacity: 0.6; cursor: not-allowed; }
 
-.progressCard { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.progressCard { background: var(--card); border: 1px solid var(--border2); border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow); }

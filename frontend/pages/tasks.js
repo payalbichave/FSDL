@@ -4,26 +4,16 @@ import { fetchTasks, createTask, updateTask, deleteTask } from '../lib/api';
 import toast from 'react-hot-toast';
 import styles from '../styles/Tasks.module.css';
 
-const DEMO = [
-  { _id: 't1', title: 'Submit OS Assignment 4',          priority: 'high',   status: 'pending',   deadline: '2026-04-01' },
-  { _id: 't2', title: 'Revise Linear Algebra Ch. 6–8',   priority: 'medium', status: 'pending',   deadline: '2026-04-03' },
-  { _id: 't3', title: 'Group project: ML model training', priority: 'high',   status: 'pending',   deadline: '2026-04-05' },
-  { _id: 't4', title: 'Read Quantum Mechanics Ch. 10',   priority: 'low',    status: 'pending',   deadline: '2026-04-07' },
-  { _id: 't5', title: 'DSA Assignment 3',                priority: 'high',   status: 'completed', deadline: '2026-03-29' },
-  { _id: 't6', title: 'Mid-sem practicals',              priority: 'medium', status: 'completed', deadline: '2026-03-28' },
-  { _id: 't7', title: 'Submit English report',           priority: 'low',    status: 'completed', deadline: '2026-03-27' },
-];
-
 const PILL = { high: styles.pillHigh, medium: styles.pillMed, low: styles.pillLow };
 
 export default function TasksPage() {
-  const [tasks, setTasks]   = useState(DEMO);
+  const [tasks, setTasks]   = useState([]);
   const [form, setForm]     = useState({ title: '', priority: 'high', deadline: '' });
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
     fetchTasks()
-      .then((res) => { if (res.data.length) setTasks(res.data); })
+      .then((res) => setTasks(res.data))
       .catch(() => {});
   }, []);
 
@@ -88,7 +78,7 @@ export default function TasksPage() {
   return (
     <AppLayout>
       <div style={{ marginBottom: 28 }}>
-        <h1 style={{ fontFamily: "'DM Serif Display', serif", fontSize: 26, color: 'var(--text)' }}>Task Manager</h1>
+        <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: 26, color: 'var(--text)' }}>Task Manager</h1>
         <p style={{ fontSize: 13, color: 'var(--text3)', marginTop: 5 }}>{pending.length} pending · {doneCount} completed</p>
       </div>
 
@@ -142,7 +132,7 @@ export default function TasksPage() {
             <div style={{ fontSize: 24, fontWeight: 600, color: 'var(--text)', marginTop: 4 }}>{pct}%</div>
             <div style={{ fontSize: 11, color: 'var(--text3)', margin: '2px 0 10px' }}>{doneCount} of {tasks.length} tasks done</div>
             <div style={{ background: 'var(--card2)', borderRadius: 4, height: 6, overflow: 'hidden' }}>
-              <div style={{ background: 'linear-gradient(90deg,var(--accent),var(--teal))', width: `${pct}%`, height: '100%', borderRadius: 4, transition: 'width 0.4s' }} />
+              <div style={{ background: 'linear-gradient(90deg,var(--primary),var(--teal))', width: `${pct}%`, height: '100%', borderRadius: 4, transition: 'width 0.4s' }} />
             </div>
           </div>
         </div>

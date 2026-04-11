@@ -1,0 +1,47 @@
+.createBtn { padding: 8px 16px; background: var(--primary); color: #fff; border: none; border-radius: 8px; font-size: 12px; font-weight: 500; cursor: pointer; font-family: inherit; }
+
+/* Filter */
+.filterRow { display: flex; gap: 6px; margin-bottom: 20px; flex-wrap: wrap; }
+.filterBtn { padding: 6px 14px; background: var(--card2); border: 1px solid var(--border); border-radius: 20px; font-size: 12px; color: var(--text3); cursor: pointer; font-family: inherit; transition: all 0.15s; text-transform: capitalize; }
+.filterBtn:hover { border-color: var(--primary); color: var(--text2); }
+.filterActive { background: rgba(167,49,33,0.1); border-color: var(--primary); color: var(--primary); }
+
+/* Create Form */
+.createCard { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; margin-bottom: 20px; }
+.createForm { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.createForm input, .createForm select, .createForm textarea { background: var(--card2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 13px; color: var(--text); font-family: inherit; outline: none; }
+.createForm input:focus, .createForm select:focus, .createForm textarea:focus { border-color: var(--primary); }
+.createForm textarea { min-height: 50px; resize: vertical; }
+.createForm button { padding: 10px; background: var(--primary); color: #fff; border: none; border-radius: 8px; font-size: 13px; font-weight: 500; cursor: pointer; font-family: inherit; }
+.createForm button:disabled { opacity: 0.6; }
+.onlineLabel { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text2); padding: 9px 12px; }
+.onlineLabel input[type="checkbox"] { accent-color: var(--primary); }
+
+/* Event List */
+.eventList { display: flex; flex-direction: column; gap: 12px; }
+
+.eventCard { display: flex; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: all 0.18s; }
+.eventCard:hover { border-color: rgba(167,49,33,0.25); box-shadow: 0 4px 20px rgba(167,49,33,0.08); }
+.pastEvent { opacity: 0.6; }
+
+.dateSide { width: 70px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px 8px; border-left: 3px solid var(--primary); background: rgba(167,49,33,0.04); flex-shrink: 0; }
+.dateMonth { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text3); }
+.dateDay { font-size: 24px; font-weight: 700; color: var(--text); font-family: 'Playfair Display', serif; line-height: 1.1; }
+.dateWeekday { font-size: 10px; color: var(--text3); }
+
+.eventContent { flex: 1; padding: 14px 18px; }
+.eventTop { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.eventType { font-size: 11px; font-weight: 500; text-transform: capitalize; }
+.eventSubject { font-size: 10px; padding: 2px 8px; background: var(--card2); border-radius: 10px; color: var(--text3); }
+.eventTitle { font-size: 15px; font-weight: 500; color: var(--text); margin-bottom: 4px; }
+.eventDesc { font-size: 12px; color: var(--text3); line-height: 1.5; margin-bottom: 8px; }
+.eventMeta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11px; color: var(--text3); }
+.meetLink { display: inline-block; margin-top: 6px; padding: 4px 12px; background: var(--primary); color: #fff; border-radius: 6px; font-size: 11px; text-decoration: none; }
+
+.eventActions { display: flex; flex-direction: column; gap: 6px; padding: 14px; align-items: center; justify-content: center; }
+.rsvpBtn { padding: 8px 18px; background: var(--primary); color: #fff; border: none; border-radius: 8px; font-size: 12px; font-weight: 500; cursor: pointer; font-family: inherit; white-space: nowrap; }
+.rsvpBtn:hover { background: #3d7de8; }
+.rsvpActive { background: var(--teal); }
+.rsvpActive:hover { background: #00b092; }
+.deleteBtn { padding: 5px 12px; background: none; border: 1px solid var(--border); border-radius: 6px; color: var(--coral); font-size: 11px; cursor: pointer; font-family: inherit; }
+.deleteBtn:hover { background: rgba(255,107,107,0.08); border-color: var(--coral); }

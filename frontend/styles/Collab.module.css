@@ -1,28 +1,60 @@
-.grid { display: grid; grid-template-columns: 260px 1fr; gap: 18px; }
+.grid { display: grid; grid-template-columns: 280px 1fr; gap: 18px; }
 
 .panelHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
 .panelLabel  { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text3); }
 
-.miniInput { flex: 1; background: var(--card2); border: 1px solid var(--border); border-radius: 7px; padding: 5px 10px; font-size: 12px; color: var(--text); outline: none; font-family: inherit; width: 120px; }
-.miniInput:focus { border-color: var(--accent); }
-.miniBtn   { padding: 5px 12px; background: var(--accent); border: none; border-radius: 7px; color: #fff; font-size: 14px; cursor: pointer; font-family: inherit; }
+.miniInput { flex: 1; background: var(--card2); border: 1px solid var(--border2); border-radius: 7px; padding: 5px 10px; font-size: 12px; color: var(--text); outline: none; font-family: inherit; width: 120px; }
+.miniInput:focus { border-color: var(--primary); }
+.miniBtn   { padding: 5px 12px; background: var(--primary); border: none; border-radius: 7px; color: #fff; font-size: 12px; cursor: pointer; font-family: inherit; white-space: nowrap; }
+.miniBtn:hover { background: var(--primary2); }
+.miniBtnGhost { padding: 5px 10px; background: transparent; border: 1px solid var(--border2); border-radius: 7px; color: var(--text3); font-size: 12px; cursor: pointer; font-family: inherit; }
+.miniBtnGhost:hover { border-color: var(--text3); }
 
-.groupList { display: flex; flex-direction: column; gap: 8px; }
-.groupItem { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; cursor: pointer; transition: all 0.15s; }
-.groupItem:hover, .groupActive { border-color: var(--border2); background: var(--card2); }
+.joinToggle { width: 100%; padding: 7px 0; background: transparent; border: 1px dashed var(--border2); border-radius: 8px; color: var(--text3); font-size: 12px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+.joinToggle:hover { border-color: var(--primary); color: var(--primary); }
+
+.groupList { display: flex; flex-direction: column; gap: 8px; max-height: 280px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.groupItem { background: var(--card); border: 1px solid var(--border2); border-radius: 10px; padding: 12px 14px; cursor: pointer; transition: all 0.15s; box-shadow: var(--shadow); }
+.groupItem:hover, .groupActive { border-color: var(--primary); background: var(--card2); }
 .groupName  { font-size: 13px; font-weight: 500; color: var(--text); }
 .groupSub   { font-size: 11px; color: var(--text3); margin-top: 2px; }
+.groupActions { display: flex; gap: 4px; opacity: 0; transition: opacity 0.15s; }
+.groupItem:hover .groupActions { opacity: 1; }
+
+.actionBtn { width: 20px; height: 20px; border-radius: 50%; border: 1px solid var(--border2); background: var(--card2); color: var(--text3); font-size: 11px; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: inherit; line-height: 1; padding: 0; }
+.actionBtn:hover { border-color: #FF6B6B; color: #FF6B6B; background: rgba(255,107,107,0.08); }
+
 .memberRow  { display: flex; margin-top: 8px; }
-.memberAv   { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 8px; font-weight: 600; color: #fff; margin-left: -5px; border: 1.5px solid var(--navy2); }
+.memberAv   { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 8px; font-weight: 600; color: #fff; margin-left: -5px; border: 1.5px solid var(--bg2); }
 .memberAv:first-child { margin-left: 0; }
 
-.sharedCard { background: var(--card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 13px; cursor: pointer; transition: border-color 0.15s; }
-.sharedCard:hover { border-color: var(--border2); }
+.shareBtn { padding: 3px 10px; background: transparent; border: 1px solid var(--border2); border-radius: 6px; color: var(--text3); font-size: 11px; cursor: pointer; font-family: inherit; }
+.shareBtn:hover { border-color: var(--primary); color: var(--primary); }
+
+.sharedCard { background: var(--card); border: 1px solid var(--border2); border-radius: 9px; padding: 10px 13px; cursor: pointer; transition: border-color 0.15s; }
+.sharedCard:hover { border-color: var(--primary); }
 
 /* Chat */
-.chatArea   { background: var(--card); border: 1px solid var(--border); border-radius: 14px; display: flex; flex-direction: column; height: 480px; }
-.chatHeader { padding: 14px 18px; border-bottom: 1px solid var(--border); }
+.chatArea   { background: var(--card); border: 1px solid var(--border2); border-radius: 14px; display: flex; flex-direction: column; height: 520px; box-shadow: var(--shadow); }
+.chatHeader { padding: 14px 18px; border-bottom: 1px solid var(--border2); }
 .chatTitle  { font-size: 14px; font-weight: 500; color: var(--text); }
+
+.infoBtn { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--border2); background: transparent; color: var(--text3); font-size: 11px; cursor: pointer; font-family: serif; font-style: italic; font-weight: 600; }
+.infoBtn:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Group info panel */
+.infoPanel { padding: 14px 18px; border-bottom: 1px solid var(--border2); background: var(--card2); display: flex; flex-direction: column; gap: 12px; }
+.infoRow { display: flex; flex-direction: column; gap: 6px; }
+.infoLabel { font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text3); }
+.codeBox { background: var(--card); border: 1px solid var(--border2); border-radius: 6px; padding: 4px 12px; font-size: 15px; font-weight: 600; letter-spacing: 0.2em; color: var(--primary); font-family: 'Courier New', monospace; }
+.copyBtn { padding: 4px 10px; background: transparent; border: 1px solid var(--border2); border-radius: 6px; font-size: 11px; color: var(--text3); cursor: pointer; font-family: inherit; }
+.copyBtn:hover { border-color: var(--primary); color: var(--primary); }
+.memberList { display: flex; flex-wrap: wrap; gap: 6px; }
+.memberTag { display: flex; align-items: center; gap: 6px; background: var(--card); border: 1px solid var(--border2); border-radius: 6px; padding: 4px 10px; font-size: 12px; color: var(--text); }
+.memberDot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.creatorBadge { font-size: 9px; background: var(--primary); color: #fff; padding: 1px 5px; border-radius: 4px; margin-left: 4px; }
+.dangerBtn { align-self: flex-start; padding: 5px 14px; background: transparent; border: 1px solid #FF6B6B; border-radius: 7px; color: #FF6B6B; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 4px; }
+.dangerBtn:hover { background: rgba(255,107,107,0.08); }
 
 .msgs { flex: 1; overflow-y: auto; padding: 16px 18px; display: flex; flex-direction: column; gap: 12px; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
 .msg  { display: flex; gap: 10px; align-items: flex-start; }
@@ -32,10 +64,18 @@
 .msgName { font-size: 10px; color: var(--text3); margin-bottom: 3px; }
 .bubble { max-width: 420px; padding: 9px 13px; border-radius: 12px; font-size: 12.5px; line-height: 1.5; color: var(--text); }
 .msg:not(.mine) .bubble { background: var(--card2); border-radius: 4px 12px 12px 12px; }
-.mine .bubble { background: rgba(79,142,247,0.15); border-radius: 12px 4px 12px 12px; }
+.mine .bubble { background: rgba(167,49,33,0.12); border-radius: 12px 4px 12px 12px; }
 
-.chatInput { padding: 12px 16px; border-top: 1px solid var(--border); display: flex; gap: 10px; }
-.chatInput input { flex: 1; background: var(--card2); border: 1px solid var(--border); border-radius: 8px; padding: 9px 13px; color: var(--text); font-family: inherit; font-size: 13px; outline: none; transition: border-color 0.15s; }
-.chatInput input:focus { border-color: var(--accent); }
-.chatInput button { padding: 9px 16px; background: var(--accent); border: none; border-radius: 8px; color: #fff; font-size: 13px; cursor: pointer; font-family: inherit; font-weight: 500; white-space: nowrap; }
-.chatInput button:hover { background: #3d7de8; }
+.chatInput { padding: 12px 16px; border-top: 1px solid var(--border2); display: flex; gap: 10px; }
+.chatInput input { flex: 1; background: var(--card2); border: 1px solid var(--border2); border-radius: 8px; padding: 9px 13px; color: var(--text); font-family: inherit; font-size: 13px; outline: none; transition: border-color 0.15s; }
+.chatInput input:focus { border-color: var(--primary); }
+.chatInput input:disabled { opacity: 0.5; cursor: not-allowed; }
+.chatInput button { padding: 9px 16px; background: var(--primary); border: none; border-radius: 8px; color: #fff; font-size: 13px; cursor: pointer; font-family: inherit; font-weight: 500; white-space: nowrap; }
+.chatInput button:hover { background: var(--primary2); }
+.chatInput button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Share note modal */
+.modalOverlay { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 1000; }
+.modal { background: var(--card); border: 1px solid var(--border2); border-radius: 14px; padding: 24px; width: 420px; max-height: 500px; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,0.3); }
+.notePickList { display: flex; flex-direction: column; gap: 8px; }
+.notePickItem { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--card2); border: 1px solid var(--border2); border-radius: 9px; }
